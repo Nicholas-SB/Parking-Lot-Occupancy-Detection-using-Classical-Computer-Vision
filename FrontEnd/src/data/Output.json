@@ -1,0 +1,32 @@
+{
+  "park_1": {
+    "status": "occupied",
+    "edge_density": 0.081,
+    "diff_ratio": 0.42
+  },
+  "park_2": {
+    "status": "empty",
+    "edge_density": 0.012,
+    "diff_ratio": 0.03
+  },
+  "park_3": {
+    "status": "occupied",
+    "edge_density": 0.095,
+    "diff_ratio": 0.51
+  },
+  "park_4": {
+    "status": "empty",
+    "edge_density": 0.015,
+    "diff_ratio": 0.02
+  },
+  "park_5": {
+    "status": "empty",
+    "edge_density": 0.011,
+    "diff_ratio": 0.04
+  },
+  "park_6": {
+    "status": "occupied",
+    "edge_density": 0.076,
+    "diff_ratio": 0.38
+  }
+}

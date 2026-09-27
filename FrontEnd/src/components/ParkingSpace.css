@@ -1,0 +1,23 @@
+.parking-space {
+  position: absolute;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 2px solid white;
+
+  color: white;
+  font-size: 14px;
+  font-weight: bold;
+
+  transition: background-color 0.2s;
+}
+
+.parking-space.empty {
+  background-color: green;
+}
+
+.parking-space.occupied {
+  background-color: red;
+}
