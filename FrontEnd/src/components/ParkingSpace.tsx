@@ -4,27 +4,27 @@ interface ParkingSpaceProps {
   id: string;
   x: number;
   y: number;
-  w: number;
-  h: number;
-  status: "occupied" | "empty";
+  width: number;
+  height: number;
+  status: "occupied" | "empty" | "unknown";
 }
 
 function ParkingSpace({
   id,
   x,
   y,
-  w,
-  h,
+  width,
+  height,
   status,
 }: ParkingSpaceProps) {
   return (
     <div
       className={`parking-space ${status}`}
       style={{
-        left: x,
-        top: y,
-        width: w,
-        height: h,
+        left: `${x}%`,
+        top: `${y}%`,
+        width: `${width}%`,
+        height: `${height}%`,
       }}
     >
       {id}

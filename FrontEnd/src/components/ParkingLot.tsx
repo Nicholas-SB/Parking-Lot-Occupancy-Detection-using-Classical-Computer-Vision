@@ -4,6 +4,10 @@ import output from "../data/output.json"; // Remove later once connected to outp
 import "./ParkingLot.css";
 // import { useEffect, useState } from "react";
 
+// Parking Lot dimensions ratio
+const LOT_WIDTH = 900;
+const LOT_HEIGHT = 700;
+
 // interface ParkingStatus {
 //   status: "occupied" | "empty";
 //   edge_density: number;
@@ -34,20 +38,28 @@ function ParkingLot() {
   return (
     <div className="parking-lot">
       {slots.map((slot) => {
-        const parkingStatus = output[slot.id as keyof typeof output];
+        const parkingStatus = output[`park_${slot.id}` as keyof typeof output];
+        const status =
+          parkingStatus?.status === "occupied" || parkingStatus?.status === "empty"
+            ? parkingStatus.status
+            : "unknown";
 
         return (
           <ParkingSpace
             key={slot.id}
-            id={slot.id}
-            x={slot.x}
-            y={slot.y}
-            w={slot.w}
-            h={slot.h}
-            status={parkingStatus.status as "occupied" | "empty"}
+            id={String(slot.id)}
+            x={(slot.x / LOT_WIDTH) * 100}
+            y={(slot.y / LOT_HEIGHT) * 100}
+            width={(slot.width / LOT_WIDTH) * 100}
+            height={(slot.height / LOT_HEIGHT) * 100}
+            status={status}
           />
         );
       })}
+
+      
+
+
     </div>
   );
 }

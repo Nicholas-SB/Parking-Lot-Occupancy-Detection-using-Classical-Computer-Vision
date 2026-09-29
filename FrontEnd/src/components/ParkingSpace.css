@@ -5,19 +5,24 @@
   align-items: center;
   justify-content: center;
 
-  border: 2px solid white;
+  border-radius: 5px;
+  border: clamp(1px, 0.2vw, 2px) solid white;
 
   color: white;
-  font-size: 14px;
+  font-size: clamp(8px, 1.3vw, 14px);
   font-weight: bold;
-
+  
   transition: background-color 0.2s;
 }
 
 .parking-space.empty {
-  background-color: green;
+  background-color: #77DD76;
 }
 
 .parking-space.occupied {
-  background-color: red;
+  background-color: #FF6962;
+}
+
+.parking-space.unknown {
+  background-color: #807676;
 }

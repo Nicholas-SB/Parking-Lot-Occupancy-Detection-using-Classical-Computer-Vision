@@ -1,5 +1,5 @@
 main {
-  padding: 40px;
+  padding: clamp(16px, 4vw, 40px);
   text-align: center;
 }
 
