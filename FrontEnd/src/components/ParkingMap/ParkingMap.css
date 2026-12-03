@@ -1,0 +1,74 @@
+.map-panel {
+  background: #f7f7f8;
+  border: 1px solid #dadddf;
+  border-radius: 14px;
+  overflow: hidden;
+  padding: 27px;
+}
+
+.legend {
+  display: flex;
+  gap: 22px;
+  flex-wrap: wrap;
+  margin: 25px 0 20px;
+}
+
+.legend > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #62656b;
+}
+
+.legend-swatch {
+  width: 13px;
+  height: 13px;
+  border-radius: 3px;
+}
+
+.legend-swatch.empty {
+  background: #e1e3e6;
+  border: 1px solid #9b9fa6;
+}
+
+.legend-swatch.occupied {
+  background: #d66c35;
+  border: 1px solid #c65b25;
+}
+
+.legend-swatch.unknown {
+  border: 1px dashed #898e96;
+}
+
+.map-panel h2 {
+  font-size: 21px;
+  letter-spacing: -.5px;
+  font-weight: 600;
+}
+
+@media (max-width: 1050px) {
+  .map-panel {
+    padding: 22px;
+  }
+}
+
+@media (max-width: 850px) {
+  .map-panel {
+    grid-row: 1;
+  }
+}
+
+@media (max-width: 480px) {
+  .map-panel {
+    padding: 18px;
+  }
+
+  .legend {
+    gap: 15px;
+  }
+
+  .legend > span {
+    font-size: 12px;
+  }
+}

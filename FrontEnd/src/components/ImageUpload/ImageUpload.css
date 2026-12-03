@@ -1,0 +1,53 @@
+.upload-placeholder {
+  margin-top: 24px;
+  border-top: 1px solid var(--border);
+  padding-top: 22px;
+}
+
+.upload-heading {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+.upload-icon {
+  display: inline-grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 7px;
+  background: #e9eaec;
+  color: #686b70;
+}
+
+.upload-icon svg {
+  width: 21px;
+  height: 21px;
+}
+
+.upload-heading h3 {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.upload-placeholder button {
+  width: 100%;
+  padding: 12px 8px;
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 13px;
+}
+
+.upload-placeholder button:hover {
+  background: #b54816;
+  border-color: #b54816;
+}
+
+.upload-placeholder button:active {
+  background: #a54113;
+  border-color: #a54113;
+}

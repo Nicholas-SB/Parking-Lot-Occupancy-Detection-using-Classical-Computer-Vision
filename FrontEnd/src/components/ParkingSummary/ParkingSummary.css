@@ -1,0 +1,56 @@
+.summary {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 26px;
+}
+
+.summary-card {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 16px;
+  background: #f4f4f5;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 21px 22px;
+}
+
+.summary-card > span {
+  font-size: 14px;
+  color: #51545a;
+}
+
+.summary-card strong {
+  font-size: 32px;
+  letter-spacing: -1px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 1050px) {
+  .summary-card {
+    padding: 18px 16px;
+    gap: 10px;
+  }
+
+  .summary-card strong {
+    font-size: 27px;
+  }
+}
+
+@media (max-width: 480px) {
+  .summary {
+    gap: 10px;
+  }
+
+  .summary-card {
+    padding: 16px 12px;
+    grid-template-columns: 1fr;
+    gap: 8px;
+  }
+
+  .summary-card > span {
+    font-size: 13px;
+  }
+}

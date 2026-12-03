@@ -1,35 +1,43 @@
-main {
-  padding: clamp(16px, 4vw, 40px);
-  text-align: center;
+.dashboard {
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 0 clamp(20px, 4vw, 64px) 40px;
 }
 
-.legend {
-  display: flex;
-  justify-content: center;
-  gap: 30px;
-
-  margin-top: 20px;
+.page-title {
+  padding: 42px 0 30px;
+  font-size: clamp(28px, 3vw, 40px);
+  font-weight: 600;
+  letter-spacing: -1.5px;
+  line-height: 1.15;
 }
 
-.legend span {
-  display: flex;
-  align-items: center;
-  gap: 8px;
+.workspace {
+  display: grid;
+  grid-template-columns: minmax(285px, 0.85fr) minmax(0, 2fr);
+  gap: 24px;
+  align-items: start;
 }
 
-.legend-box {
-  width: 20px;
-  height: 20px;
-
-  display: inline-block;
-
-  border: 1px solid #333;
+@media (max-width: 1050px) {
+  .workspace {
+    grid-template-columns: 285px minmax(0, 1fr);
+    gap: 18px;
+  }
 }
 
-.legend-box.empty {
-  background-color: green;
+@media (max-width: 850px) {
+  .workspace {
+    grid-template-columns: 1fr;
+  }
 }
 
-.legend-box.occupied {
-  background-color: red;
+@media (max-width: 480px) {
+  .dashboard {
+    padding: 0 16px 40px;
+  }
+
+  .page-title {
+    padding: 30px 0 24px;
+  }
 }

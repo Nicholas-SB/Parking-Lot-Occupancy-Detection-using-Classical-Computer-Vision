@@ -1,0 +1,36 @@
+.topbar {
+  min-height: 88px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  border-bottom: 1px solid #b9bdc4;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #292b2d;
+  text-decoration: none;
+  font-size: 22px;
+  font-weight: 700;
+  letter-spacing: -.7px;
+}
+
+.brand-mark {
+  display: grid;
+  place-items: center;
+  width: 33px;
+  height: 35px;
+  background: var(--accent);
+  border-radius: 9px;
+  color: white;
+  font-size: 22px;
+}
+
+@media (max-width: 480px) {
+  .topbar {
+    min-height: 72px;
+  }
+}

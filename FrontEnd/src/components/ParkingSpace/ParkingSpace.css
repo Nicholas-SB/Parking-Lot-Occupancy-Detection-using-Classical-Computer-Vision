@@ -1,0 +1,52 @@
+.parking-space {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border-radius: 3px;
+  border: 1px solid #a1a6af;
+  font-size: clamp(10px, 2cqw, 16px);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  transition: filter .15s, box-shadow .15s;
+}
+
+.parking-space.empty {
+  background: #e1e3e6;
+  color: #35393e;
+  border-color: #f0f1f3;
+}
+
+.parking-space.occupied {
+  background: #d66c35;
+  color: #1f2226;
+  border-color: #ed8b59;
+}
+
+.parking-space.unknown {
+  background: #3c4046;
+  color: #c3c7ce;
+  border-style: dashed;
+  border-color: #858b95;
+}
+
+.parking-space:hover {
+  filter: brightness(1.15);
+}
+
+.parking-space.is-selected {
+  box-shadow: 0 0 0 3px #36393e, 0 0 0 5px #ffa477;
+  z-index: 1;
+}
+
+.parking-space:focus-visible {
+  outline: 2px solid #fff;
+  outline-offset: 3px;
+  z-index: 2;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .parking-space {
+    transition: none;
+  }
+}

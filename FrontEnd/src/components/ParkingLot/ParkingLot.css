@@ -1,0 +1,10 @@
+.parking-lot {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 9 / 7;
+  background: #36393e;
+  border-radius: 9px;
+  overflow: hidden;
+  isolation: isolate;
+  container-type: inline-size;
+}
