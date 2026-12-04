@@ -1,0 +1,469 @@
+{
+ "001.jpg": {
+  "period": "Afternoon",
+  "raw": "Timestamp _ 23 Sept 2026 - 11.03",
+  "in_cv_ready": true
+ },
+ "002.jpg": {
+  "period": "Afternoon",
+  "raw": "Timestamp _ 23 Sept 2026 - 11.34",
+  "in_cv_ready": true
+ },
+ "003.jpg": {
+  "period": "Afternoon",
+  "raw": "Timestamp _ 23 Sept 2026 - 11.53",
+  "in_cv_ready": true
+ },
+ "004.jpg": {
+  "period": "Afternoon",
+  "raw": "Timestamp _ 23 Sept 2026 - 12.15",
+  "in_cv_ready": true
+ },
+ "005.jpg": {
+  "period": "Afternoon",
+  "raw": "Timestamp _ 23 Sept 2026 - 12.34",
+  "in_cv_ready": true
+ },
+ "006.jpg": {
+  "period": "Afternoon",
+  "raw": "Timestamp _ 23 Sept 2026 - 12.56",
+  "in_cv_ready": true
+ },
+ "007.jpg": {
+  "period": "Afternoon",
+  "raw": "Timestamp _ 23 Sept 2026 - 13.17",
+  "in_cv_ready": true
+ },
+ "008.jpg": {
+  "period": "Afternoon",
+  "raw": "Timestamp _ 23 Sept 2026 - 13.38",
+  "in_cv_ready": true
+ },
+ "009.jpg": {
+  "period": "Afternoon",
+  "raw": "Timestamp _ 23 Sept 2026 - 13.57",
+  "in_cv_ready": true
+ },
+ "010.jpg": {
+  "period": "Afternoon",
+  "raw": "Timestamp _ 23 Sept 2026 - 14.15",
+  "in_cv_ready": true
+ },
+ "011.jpg": {
+  "period": "Afternoon",
+  "raw": "Timestamp _ 23 Sept 2026 - 14.36",
+  "in_cv_ready": true
+ },
+ "012.jpg": {
+  "period": "Afternoon",
+  "raw": "Timestamp _ 23 Sept 2026 - 15.00",
+  "in_cv_ready": true
+ },
+ "013.jpg": {
+  "period": "Afternoon",
+  "raw": "Timestamp _ 24 - Sept 2026 - 11.26",
+  "in_cv_ready": true
+ },
+ "014.jpg": {
+  "period": "Afternoon",
+  "raw": "Timestamp _ 24 - Sept 2026 - 11.41",
+  "in_cv_ready": true
+ },
+ "015.jpg": {
+  "period": "Afternoon",
+  "raw": "Timestamp _ 24 - Sept 2026 - 12.06",
+  "in_cv_ready": true
+ },
+ "016.jpg": {
+  "period": "Afternoon",
+  "raw": "Timestamp _ 24 - Sept 2026 - 12.31",
+  "in_cv_ready": false
+ },
+ "017.jpg": {
+  "period": "Afternoon",
+  "raw": "Timestamp _ 24 Sept 2026 - 11.09",
+  "in_cv_ready": true
+ },
+ "018.jpg": {
+  "period": "Afternoon",
+  "raw": "Timestamp _ 24 Sept 2026 - 12.46",
+  "in_cv_ready": true
+ },
+ "019.jpg": {
+  "period": "Afternoon",
+  "raw": "Timestamp _ 24 Sept 2026 - 13.01",
+  "in_cv_ready": true
+ },
+ "020.jpg": {
+  "period": "Afternoon",
+  "raw": "Timestamp _ 24 Sept 2026 - 13.24",
+  "in_cv_ready": true
+ },
+ "021.jpg": {
+  "period": "Afternoon",
+  "raw": "Timestamp _ 24 Sept 2026 - 14.03",
+  "in_cv_ready": true
+ },
+ "022.jpg": {
+  "period": "Afternoon",
+  "raw": "Timestamp _ 25 Sept 2026 - 11.52",
+  "in_cv_ready": true
+ },
+ "023.jpg": {
+  "period": "Afternoon",
+  "raw": "Timestamp _ 25 Sept 2026 - 12.17",
+  "in_cv_ready": true
+ },
+ "024.jpg": {
+  "period": "Afternoon",
+  "raw": "Timestamp _ 25 Sept 2026 - 12.37",
+  "in_cv_ready": true
+ },
+ "025.jpg": {
+  "period": "Empty",
+  "raw": "Timestamp _ 23 Sept 2026 - 05.56",
+  "in_cv_ready": false,
+  "note": "= reference_cv.jpg (day empty reference)"
+ },
+ "026.jpg": {
+  "period": "Evening",
+  "raw": "Timestamp _ 21 Sept 2026 - 15.19",
+  "in_cv_ready": true
+ },
+ "027.jpg": {
+  "period": "Evening",
+  "raw": "Timestamp _ 22 Sept 2026 - 15.04",
+  "in_cv_ready": true
+ },
+ "028.jpg": {
+  "period": "Evening",
+  "raw": "Timestamp _ 22 Sept 2026 - 15.46",
+  "in_cv_ready": true
+ },
+ "029.jpg": {
+  "period": "Evening",
+  "raw": "Timestamp _ 22 Sept 2026 - 16.34",
+  "in_cv_ready": true
+ },
+ "030.jpg": {
+  "period": "Evening",
+  "raw": "Timestamp _ 22 Sept 2026 - 17.08",
+  "in_cv_ready": true
+ },
+ "031.jpg": {
+  "period": "Evening",
+  "raw": "Timestamp _ 22 Sept 2026 - 17.42",
+  "in_cv_ready": true
+ },
+ "032.jpg": {
+  "period": "Evening",
+  "raw": "Timestamp _ 23 Sept 2026 - 15.15",
+  "in_cv_ready": true
+ },
+ "033.jpg": {
+  "period": "Evening",
+  "raw": "Timestamp _ 23 Sept 2026 - 15.33",
+  "in_cv_ready": true
+ },
+ "034.jpg": {
+  "period": "Evening",
+  "raw": "Timestamp _ 23 Sept 2026 - 15.47",
+  "in_cv_ready": true
+ },
+ "035.jpg": {
+  "period": "Evening",
+  "raw": "Timestamp _ 23 Sept 2026 - 16.01",
+  "in_cv_ready": true
+ },
+ "036.jpg": {
+  "period": "Evening",
+  "raw": "Timestamp _ 23 Sept 2026 - 16.14",
+  "in_cv_ready": true
+ },
+ "037.jpg": {
+  "period": "Evening",
+  "raw": "Timestamp _ 23 Sept 2026 - 16.32",
+  "in_cv_ready": true
+ },
+ "038.jpg": {
+  "period": "Evening",
+  "raw": "Timestamp _ 23 Sept 2026 - 16.45",
+  "in_cv_ready": true
+ },
+ "039.jpg": {
+  "period": "Evening",
+  "raw": "Timestamp _ 24 Sept 2026 - 15.02",
+  "in_cv_ready": true
+ },
+ "040.jpg": {
+  "period": "Evening",
+  "raw": "Timestamp _ 24 Sept 2026 - 16.57",
+  "in_cv_ready": true
+ },
+ "041.jpg": {
+  "period": "Evening",
+  "raw": "Timestamp _ 24 Sept 2026 - 17.20",
+  "in_cv_ready": true
+ },
+ "042.jpg": {
+  "period": "Evening",
+  "raw": "Timestamp _ 24 Sept 2026 - 17.40",
+  "in_cv_ready": true
+ },
+ "043.jpg": {
+  "period": "Evening",
+  "raw": "Timestamp _ 25 Sept 2026 - 15.00",
+  "in_cv_ready": true
+ },
+ "044.jpg": {
+  "period": "Evening",
+  "raw": "Timestamp _ 25 Sept 2026 - 15.16",
+  "in_cv_ready": true
+ },
+ "045.jpg": {
+  "period": "Evening",
+  "raw": "Timestamp _ 25 Sept 2026 - 15.33",
+  "in_cv_ready": true
+ },
+ "046.jpg": {
+  "period": "Evening",
+  "raw": "Timestamp _ 25 Sept 2026 - 15.46",
+  "in_cv_ready": true
+ },
+ "047.jpg": {
+  "period": "Evening",
+  "raw": "Timestamp _ 25 Sept 2026 - 16.01",
+  "in_cv_ready": true
+ },
+ "048.jpg": {
+  "period": "Morning",
+  "raw": "Timestamp _ 23 - Sept 2026 - 07.56",
+  "in_cv_ready": true
+ },
+ "049.jpg": {
+  "period": "Morning",
+  "raw": "Timestamp _ 23 Sept 2026 - 06.29",
+  "in_cv_ready": true
+ },
+ "050.jpg": {
+  "period": "Morning",
+  "raw": "Timestamp _ 23 Sept 2026 - 06.54",
+  "in_cv_ready": true
+ },
+ "051.jpg": {
+  "period": "Morning",
+  "raw": "Timestamp _ 23 Sept 2026 - 07.12",
+  "in_cv_ready": true
+ },
+ "052.jpg": {
+  "period": "Morning",
+  "raw": "Timestamp _ 23 Sept 2026 - 08.17",
+  "in_cv_ready": true
+ },
+ "053.jpg": {
+  "period": "Morning",
+  "raw": "Timestamp _ 23 Sept 2026 - 08.42",
+  "in_cv_ready": true
+ },
+ "054.jpg": {
+  "period": "Morning",
+  "raw": "Timestamp _ 23 Sept 2026 - 09.02",
+  "in_cv_ready": true
+ },
+ "055.jpg": {
+  "period": "Morning",
+  "raw": "Timestamp _ 23 Sept 2026 - 09.24",
+  "in_cv_ready": true
+ },
+ "056.jpg": {
+  "period": "Morning",
+  "raw": "Timestamp _ 23 Sept 2026 - 09.57",
+  "in_cv_ready": true
+ },
+ "057.jpg": {
+  "period": "Morning",
+  "raw": "Timestamp _ 23 Sept 2026 - 10.57",
+  "in_cv_ready": true
+ },
+ "058.jpg": {
+  "period": "Morning",
+  "raw": "Timestamp _ 24 - Sept 2026 - 07.39",
+  "in_cv_ready": true
+ },
+ "059.jpg": {
+  "period": "Morning",
+  "raw": "Timestamp _ 24 - Sept 2026 - 07.59",
+  "in_cv_ready": true
+ },
+ "060.jpg": {
+  "period": "Morning",
+  "raw": "Timestamp _ 24 - Sept 2026 - 08.13",
+  "in_cv_ready": true
+ },
+ "061.jpg": {
+  "period": "Morning",
+  "raw": "Timestamp _ 24 - Sept 2026 - 08.30",
+  "in_cv_ready": true
+ },
+ "062.jpg": {
+  "period": "Morning",
+  "raw": "Timestamp _ 24 - Sept 2026 - 08.45",
+  "in_cv_ready": true
+ },
+ "063.jpg": {
+  "period": "Morning",
+  "raw": "Timestamp _ 24 - Sept 2026 - 09.02",
+  "in_cv_ready": true
+ },
+ "064.jpg": {
+  "period": "Morning",
+  "raw": "Timestamp _ 24 - Sept 2026 - 09.19",
+  "in_cv_ready": true
+ },
+ "065.jpg": {
+  "period": "Morning",
+  "raw": "Timestamp _ 24 - Sept 2026 - 09.38",
+  "in_cv_ready": true
+ },
+ "066.jpg": {
+  "period": "Morning",
+  "raw": "Timestamp _ 24 - Sept 2026 - 10.01",
+  "in_cv_ready": true
+ },
+ "067.jpg": {
+  "period": "Morning",
+  "raw": "Timestamp _ 24 - Sept 2026 - 10.23",
+  "in_cv_ready": false
+ },
+ "068.jpg": {
+  "period": "Morning",
+  "raw": "Timestamp _ 25 Sept 2026 - 07.50",
+  "in_cv_ready": true
+ },
+ "069.jpg": {
+  "period": "Morning",
+  "raw": "Timestamp _ 25 Sept 2026 - 08.09",
+  "in_cv_ready": true
+ },
+ "070.jpg": {
+  "period": "Morning",
+  "raw": "Timestamp _ 25 Sept 2026 - 08.25",
+  "in_cv_ready": true
+ },
+ "071.jpg": {
+  "period": "Morning",
+  "raw": "Timestamp _ 25 Sept 2026 - 08.41",
+  "in_cv_ready": true
+ },
+ "072.jpg": {
+  "period": "Morning",
+  "raw": "Timestamp _ 25 Sept 2026 - 09.00",
+  "in_cv_ready": true
+ },
+ "073.jpg": {
+  "period": "Night",
+  "raw": "Timestamp _ 22 Sept 2026 - 17.57",
+  "in_cv_ready": false
+ },
+ "074.jpg": {
+  "period": "Night",
+  "raw": "Timestamp _ 22 Sept 2026 - 18.13",
+  "in_cv_ready": true
+ },
+ "075.jpg": {
+  "period": "Night",
+  "raw": "Timestamp _ 22 Sept 2026 - 18.29",
+  "in_cv_ready": true
+ },
+ "076.jpg": {
+  "period": "Night",
+  "raw": "Timestamp _ 22 Sept 2026 - 18.52",
+  "in_cv_ready": true
+ },
+ "077.jpg": {
+  "period": "Night",
+  "raw": "Timestamp _ 23 Sept 2026 - 18.03",
+  "in_cv_ready": true
+ },
+ "078.jpg": {
+  "period": "Night",
+  "raw": "Timestamp _ 23 Sept 2026 - 18.17",
+  "in_cv_ready": true
+ },
+ "079.jpg": {
+  "period": "Night",
+  "raw": "Timestamp _ 23 Sept 2026 - 18.32",
+  "in_cv_ready": true
+ },
+ "080.jpg": {
+  "period": "Night",
+  "raw": "Timestamp _ 23 Sept 2026 - 18.44",
+  "in_cv_ready": true
+ },
+ "081.jpg": {
+  "period": "Night",
+  "raw": "Timestamp _ 23 Sept 2026 - 19.03",
+  "in_cv_ready": true
+ },
+ "082.jpg": {
+  "period": "Night",
+  "raw": "Timestamp _ 23 Sept 2026 - 19.18",
+  "in_cv_ready": true
+ },
+ "083.jpg": {
+  "period": "Night",
+  "raw": "Timestamp _ 23 Sept 2026 - 19.32",
+  "in_cv_ready": true
+ },
+ "084.jpg": {
+  "period": "Night",
+  "raw": "Timestamp _ 23 Sept 2026 - 19.59",
+  "in_cv_ready": true
+ },
+ "085.jpg": {
+  "period": "Night",
+  "raw": "Timestamp _ 24 Sept 2026 - 18.16",
+  "in_cv_ready": true
+ },
+ "086.jpg": {
+  "period": "Night",
+  "raw": "Timestamp _ 24 Sept 2026 - 18.32",
+  "in_cv_ready": true
+ },
+ "087.jpg": {
+  "period": "Night",
+  "raw": "Timestamp _ 24 Sept 2026 - 18.44",
+  "in_cv_ready": true
+ },
+ "088.jpg": {
+  "period": "Night",
+  "raw": "Timestamp _ 24 Sept 2026 - 19.02",
+  "in_cv_ready": true
+ },
+ "089.jpg": {
+  "period": "Night",
+  "raw": "Timestamp _ 25 Sept 2026 - 18.01",
+  "in_cv_ready": true
+ },
+ "090.jpg": {
+  "period": "Night",
+  "raw": "Timestamp _ 25 Sept 2026 - 18.17",
+  "in_cv_ready": true
+ },
+ "091.jpg": {
+  "period": "Night",
+  "raw": "Timestamp _ 25 Sept 2026 - 18.33",
+  "in_cv_ready": true
+ },
+ "092.jpg": {
+  "period": "Night",
+  "raw": "Timestamp _ 25 Sept 2026 - 18.56",
+  "in_cv_ready": true
+ },
+ "093.jpg": {
+  "period": "Night",
+  "raw": "Timestamp _ 25 Sept 2026 - 19.29",
+  "in_cv_ready": true,
+  "note": "night empty reference (exclude from scoring)"
+ }
+}
