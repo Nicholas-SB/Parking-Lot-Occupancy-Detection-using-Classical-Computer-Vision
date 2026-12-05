@@ -568,8 +568,8 @@
       "15": "empty",
       "16": "occupied",
       "17": "empty",
-      "18": "empty",
-      "19": "occupied",
+      "18": "occupied",
+      "19": "empty",
       "20": "empty"
     },
     "029.jpg": {
@@ -591,7 +591,7 @@
       "16": "occupied",
       "17": "empty",
       "18": "occupied",
-      "19": "occupied",
+      "19": "empty",
       "20": "empty"
     },
     "030.jpg": {

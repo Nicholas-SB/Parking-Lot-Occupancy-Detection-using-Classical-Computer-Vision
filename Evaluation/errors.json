@@ -334,28 +334,10 @@
  },
  {
   "frame": "028.jpg",
-  "slot": 18,
-  "period": "Evening",
-  "method": "diff",
-  "kind": "FP",
-  "edge": 0.09,
-  "diff": 0.7156
- },
- {
-  "frame": "028.jpg",
-  "slot": 18,
+  "slot": 19,
   "period": "Evening",
   "method": "edge",
   "kind": "FP",
-  "edge": 0.09,
-  "diff": 0.7156
- },
- {
-  "frame": "028.jpg",
-  "slot": 19,
-  "period": "Evening",
-  "method": "diff",
-  "kind": "FN",
   "edge": 0.093,
   "diff": 0.2973
  },
@@ -417,8 +399,8 @@
   "frame": "029.jpg",
   "slot": 19,
   "period": "Evening",
-  "method": "diff",
-  "kind": "FN",
+  "method": "edge",
+  "kind": "FP",
   "edge": 0.0851,
   "diff": 0.236
  },
