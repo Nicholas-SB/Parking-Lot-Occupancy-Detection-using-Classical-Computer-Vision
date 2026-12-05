@@ -24,4 +24,4 @@ dist-ssr
 *.sw?
 
 #Path where images will extract
-Dataset/Extracted/
+Dataset/Extracted/__pycache__/ 

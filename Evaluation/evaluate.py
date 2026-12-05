@@ -1,16 +1,19 @@
 import json
 import glob
+from collections import Counter
 import matplotlib.pyplot as plt
 
 LABELS_PATH = "./Evaluation/labels_final.json"
 PERIODS_PATH = "./Evaluation/frame_periods.json"
 OUTPUTS_GLOB = "./Preprocessing/results_ground_truth_final/*_output.json"
+ERRORS_PATH = "./Evaluation/errors.json"
 
 PERIODS = ["Morning", "Afternoon", "Evening", "Night", "ALL"]
 METHODS = ["edge", "diff", "combined"]
 
 WIDTH = 0.25
 
+# %% Evaluation
 def load_json(path):
     with open(path, 'r', encoding="utf-8") as file:
         return json.load(file)
@@ -23,10 +26,17 @@ def metrics(tp, fn, fp, tn):
     f1 = 2 * precision * recall / (precision + recall) if (precision + recall) else 0
     return acc, precision, recall, f1
 
+def column(slot_id):
+    """Slots 1-7 = left column, 8-14 = middle, 15-20 = right. Neighbours (id +/- 1) are stacked vertically."""
+    if (slot_id <= 7): return "L"
+    if (slot_id <= 14): return "M"
+    return "R"
+
 labels = load_json(LABELS_PATH)["images"]
 periods = load_json(PERIODS_PATH)
 
 counts = {}
+errors = []
 
 for path in glob.glob(OUTPUTS_GLOB):
     out = load_json(path)
@@ -34,7 +44,7 @@ for path in glob.glob(OUTPUTS_GLOB):
     if (frame not in labels): continue
 
     for slot in out["slots"]:
-        truth = labels[out["image"]][str(slot["id"])]
+        truth = labels[frame][str(slot["id"])]
         preds = {
             "edge": slot["edge_status"],
             "diff": slot["diff_status"],
@@ -43,6 +53,17 @@ for path in glob.glob(OUTPUTS_GLOB):
 
         period = periods[frame]["period"]
         for method, pred in preds.items():
+            if (method != "combined" and pred != truth):
+                errors.append({
+                    "frame": frame,
+                    "slot": slot["id"],
+                    "period": period,
+                    "method": method,
+                    "kind": "FP" if (pred == "occupied") else "FN",
+                    "edge": slot["edge_density"],
+                    "diff": slot["diff_ratio"],
+                })
+
             for key in [(period, method), ("ALL", method)]:
                 if (key not in counts):
                     counts[key] = [0, 0, 0, 0]
@@ -60,6 +81,27 @@ for period in PERIODS:
         print(f"TP {c[0]} | FN {c[1]} | FP {c[2]} | TN {c[3]}")
         print(f"Accuracy {acc:.4f} | Precision {precision:.4f} | Recall {recall:.4f} | F1 {f1:.4f}\n")
 
+# %% Error analysis
+errors.sort(key=lambda e: (e["frame"], e["slot"], e["method"]))
+with open(ERRORS_PATH, "w", encoding="utf-8") as file:
+    json.dump(errors, file, indent=1)
+
+print(f"Total errors (edge + diff): {len(errors)}")
+print("By method / kind:", Counter((e["method"], e["kind"]) for e in errors))
+print("By period / method:", Counter((e["period"], e["method"]) for e in errors))
+print("Most error-prone slots:", Counter(e["slot"] for e in errors).most_common(5))
+
+fps = [e for e in errors if (e["kind"] == "FP")]
+parallax = 0
+for e in fps:
+    for neighbour in [e["slot"] - 1, e["slot"] + 1]:
+        same_column = (1 <= neighbour <= 20 and column(neighbour) == column(e["slot"]))
+        if (same_column and labels[e["frame"]][str(neighbour)] == "occupied"):
+            parallax += 1
+            break
+print(f"FPs with an occupied neighbour (possible parallax): {parallax} of {len(fps)} ({parallax / len(fps):.0%})\n")
+
+# %% Figures
 def draw_matrix(ax, c, title):
     matrix = [[c[0], c[1]],
               [c[2], c[3]]]
