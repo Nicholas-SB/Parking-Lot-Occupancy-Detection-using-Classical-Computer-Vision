@@ -1,32 +1,102 @@
 {
   "park_1": {
-    "status": "occupied",
-    "edge_density": 0.081,
-    "diff_ratio": 0.42
+    "status": "empty",
+    "edge_density": 0.0217,
+    "diff_ratio": 0.0655
   },
   "park_2": {
     "status": "empty",
-    "edge_density": 0.012,
-    "diff_ratio": 0.03
+    "edge_density": 0.0136,
+    "diff_ratio": 0.0139
   },
   "park_3": {
-    "status": "occupied",
-    "edge_density": 0.095,
-    "diff_ratio": 0.51
+    "status": "empty",
+    "edge_density": 0.0063,
+    "diff_ratio": 0.0007
   },
   "park_4": {
     "status": "empty",
-    "edge_density": 0.015,
-    "diff_ratio": 0.02
+    "edge_density": 0.0091,
+    "diff_ratio": 0.0057
   },
   "park_5": {
     "status": "empty",
-    "edge_density": 0.011,
-    "diff_ratio": 0.04
+    "edge_density": 0.0098,
+    "diff_ratio": 0.0
   },
   "park_6": {
+    "status": "empty",
+    "edge_density": 0.0042,
+    "diff_ratio": 0.0
+  },
+  "park_7": {
+    "status": "empty",
+    "edge_density": 0.0047,
+    "diff_ratio": 0.0
+  },
+  "park_8": {
     "status": "occupied",
-    "edge_density": 0.076,
-    "diff_ratio": 0.38
+    "edge_density": 0.1612,
+    "diff_ratio": 0.8496
+  },
+  "park_9": {
+    "status": "occupied",
+    "edge_density": 0.2398,
+    "diff_ratio": 0.6274
+  },
+  "park_10": {
+    "status": "occupied",
+    "edge_density": 0.1504,
+    "diff_ratio": 0.8877
+  },
+  "park_11": {
+    "status": "occupied",
+    "edge_density": 0.151,
+    "diff_ratio": 0.7283
+  },
+  "park_12": {
+    "status": "occupied",
+    "edge_density": 0.1272,
+    "diff_ratio": 0.848
+  },
+  "park_13": {
+    "status": "occupied",
+    "edge_density": 0.0826,
+    "diff_ratio": 0.9738
+  },
+  "park_14": {
+    "status": "occupied",
+    "edge_density": 0.0901,
+    "diff_ratio": 0.576
+  },
+  "park_15": {
+    "status": "occupied",
+    "edge_density": 0.1408,
+    "diff_ratio": 0.9253
+  },
+  "park_16": {
+    "status": "occupied",
+    "edge_density": 0.1879,
+    "diff_ratio": 0.8331
+  },
+  "park_17": {
+    "status": "occupied",
+    "edge_density": 0.1665,
+    "diff_ratio": 0.6744
+  },
+  "park_18": {
+    "status": "occupied",
+    "edge_density": 0.1856,
+    "diff_ratio": 0.4698
+  },
+  "park_19": {
+    "status": "occupied",
+    "edge_density": 0.1348,
+    "diff_ratio": 0.7509
+  },
+  "park_20": {
+    "status": "occupied",
+    "edge_density": 0.1984,
+    "diff_ratio": 0.6991
   }
 }
