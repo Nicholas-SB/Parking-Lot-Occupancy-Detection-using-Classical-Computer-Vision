@@ -136,21 +136,21 @@
  },
  {
   "frame": "023.jpg",
-  "slot": 10,
+  "slot": 9,
   "period": "Afternoon",
   "method": "diff",
   "kind": "FP",
-  "edge": 0.1156,
-  "diff": 0.9305
+  "edge": 0.1181,
+  "diff": 0.532
  },
  {
   "frame": "023.jpg",
-  "slot": 10,
+  "slot": 9,
   "period": "Afternoon",
   "method": "edge",
   "kind": "FP",
-  "edge": 0.1156,
-  "diff": 0.9305
+  "edge": 0.1181,
+  "diff": 0.532
  },
  {
   "frame": "023.jpg",
