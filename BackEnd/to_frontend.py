@@ -19,6 +19,7 @@ def to_frontend(result):
 
     return converted
 
-results = load_json(INPUT_PATH)
-with open(OUTPUT_PATH, 'w', encoding="utf-8") as file:
-    json.dump(to_frontend(results), file, indent=2)
+if (__name__ == "__main__"):
+    results = load_json(INPUT_PATH)
+    with open(OUTPUT_PATH, 'w', encoding="utf-8") as file:
+        json.dump(to_frontend(results), file, indent=2)
