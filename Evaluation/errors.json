@@ -720,6 +720,24 @@
   "diff": 0.3958
  },
  {
+  "frame": "044.jpg",
+  "slot": 20,
+  "period": "Evening",
+  "method": "diff",
+  "kind": "FP",
+  "edge": 0.1984,
+  "diff": 0.6991
+ },
+ {
+  "frame": "044.jpg",
+  "slot": 20,
+  "period": "Evening",
+  "method": "edge",
+  "kind": "FP",
+  "edge": 0.1984,
+  "diff": 0.6991
+ },
+ {
   "frame": "048.jpg",
   "slot": 1,
   "period": "Morning",
