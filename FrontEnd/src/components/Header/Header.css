@@ -1,18 +1,18 @@
 .topbar {
+  background: #292b2d;
+  color: #f7f7f8;
+}
+
+.topbar-inner {
   min-height: 88px;
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 20px;
-  border-bottom: 1px solid #b9bdc4;
 }
 
 .brand {
   display: flex;
   align-items: center;
   gap: 10px;
-  color: #292b2d;
-  text-decoration: none;
   font-size: 22px;
   font-weight: 700;
   letter-spacing: -.7px;
@@ -30,7 +30,7 @@
 }
 
 @media (max-width: 480px) {
-  .topbar {
+  .topbar-inner {
     min-height: 72px;
   }
 }

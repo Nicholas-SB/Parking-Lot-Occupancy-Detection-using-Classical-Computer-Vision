@@ -1,5 +1,11 @@
 export type ParkingStatus = "occupied" | "empty" | "unknown";
 
+export type ParkingOutput = Partial<Record<`park_${number}`, {
+  status: string;
+  edge_density: number;
+  diff_ratio: number;
+}>>;
+
 export interface ParkingSlot {
   id: number;
   x: number;

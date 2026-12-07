@@ -58,7 +58,6 @@
   list-style: none;
   padding: 0 8px 0 0;
   margin: 0;
-  max-height: 373px;
   overflow-y: auto;
   scrollbar-width: thin;
   scrollbar-color: #c6c9ce transparent;
@@ -154,9 +153,21 @@
   font-weight: 600;
 }
 
-@media (min-width: 1250px) {
+@media (width > 850px) {
+  .status-panel {
+    /* Let the map set the shared grid row height. */
+    contain: size;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .status-panel > :not(.space-list) {
+    flex: none;
+  }
+
   .space-list {
-    max-height: 390px;
+    flex: 1;
+    min-height: 0;
   }
 }
 

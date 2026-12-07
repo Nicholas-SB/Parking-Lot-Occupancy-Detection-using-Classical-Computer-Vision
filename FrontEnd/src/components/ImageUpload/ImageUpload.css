@@ -1,4 +1,4 @@
-.upload-placeholder {
+.image-upload {
   margin-top: 24px;
   border-top: 1px solid var(--border);
   padding-top: 22px;
@@ -32,7 +32,7 @@
   font-weight: 600;
 }
 
-.upload-placeholder button {
+.image-upload button {
   width: 100%;
   padding: 12px 8px;
   border: 1px solid var(--accent);
@@ -42,12 +42,22 @@
   font-size: 13px;
 }
 
-.upload-placeholder button:hover {
+.image-upload button:enabled:hover {
   background: #b54816;
   border-color: #b54816;
 }
 
-.upload-placeholder button:active {
+.image-upload button:enabled:active {
   background: #a54113;
   border-color: #a54113;
+}
+
+.image-upload button:disabled {
+  opacity: 0.65;
+  cursor: wait;
+}
+
+.upload-feedback:not(:empty) {
+  margin-top: 10px;
+  font-size: 13px;
 }

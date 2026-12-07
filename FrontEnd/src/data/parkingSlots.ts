@@ -1,30 +1,25 @@
-import type { ParkingSlot, ParkingStatus } from "../parkingTypes";
+import type { ParkingOutput, ParkingSlot, ParkingStatus } from "../parkingTypes";
 import slotPositions from "./Slots.json";
-import detectionResults from "./Output.json";
+import initialOutput from "./Output.json";
 
-function getSlotStatus(slotId: number): ParkingStatus {
-  const resultKey = `park_${slotId}` as keyof typeof detectionResults;
-  const result = detectionResults[resultKey];
+function getSlotStatus(slotId: number, output: ParkingOutput): ParkingStatus {
+  const status = output[`park_${slotId}`]?.status;
 
-  if (result?.status === "occupied") {
-    return "occupied";
-  }
-
-  if (result?.status === "empty") {
-    return "empty";
+  if (status === "occupied" || status === "empty") {
+    return status;
   }
 
   return "unknown";
 }
 
 // Combine each space's position with its detected status for the UI.
-export const parkingSlots: ParkingSlot[] = slotPositions.map((slot) => {
-  return {
+export function getParkingSlots(output: ParkingOutput = initialOutput): ParkingSlot[] {
+  return slotPositions.map((slot) => ({
     id: slot.id,
     x: slot.x,
     y: slot.y,
     width: slot.width,
     height: slot.height,
-    status: getSlotStatus(slot.id),
-  };
-});
+    status: getSlotStatus(slot.id, output),
+  }));
+}

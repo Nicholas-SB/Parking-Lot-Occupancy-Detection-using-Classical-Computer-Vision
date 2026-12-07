@@ -3,3 +3,6 @@ uvicorn
 python-multipart
 opencv-python
 numpy
+matplotlib
+ipython
+ipykernel

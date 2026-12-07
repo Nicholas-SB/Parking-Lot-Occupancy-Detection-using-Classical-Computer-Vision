@@ -54,7 +54,7 @@
 }
 
 @media (max-width: 850px) {
-  .map-panel {
+  .workspace > .map-panel {
     grid-row: 1;
   }
 }

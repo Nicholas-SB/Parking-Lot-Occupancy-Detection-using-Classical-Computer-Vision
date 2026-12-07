@@ -62,7 +62,7 @@ def get_latest():
 async def analyze(file: UploadFile = File(...)):
     global latest
     data = await file.read()
-    frame = cv2.imdecode(np.frombuffer(data, np.uint8), cv2.IMREAD_COLOR)
+    frame = cv2.imdecode(np.frombuffer(data, np.uint8), cv2.IMREAD_COLOR) if data else None
     if (frame is None):
         raise HTTPException(status_code=400, detail="Could not read the uploaded file as an image.")
 

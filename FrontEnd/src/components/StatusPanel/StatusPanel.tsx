@@ -1,10 +1,13 @@
 import { useState } from "react";
 import { statusLabels } from "../../statusLabels";
-import type { ParkingSelectionProps, ParkingStatus } from "../../parkingTypes";
+import type { ParkingOutput, ParkingSelectionProps, ParkingStatus } from "../../parkingTypes";
 import ImageUpload from "../ImageUpload/ImageUpload";
 import "./StatusPanel.css";
 
 type StatusFilter = "all" | ParkingStatus;
+type StatusPanelProps = ParkingSelectionProps & {
+  onAnalyzed: (output: ParkingOutput, image: File) => void;
+};
 
 const filters: { value: StatusFilter; label: string }[] = [
   { value: "all", label: "All spaces" },
@@ -13,7 +16,7 @@ const filters: { value: StatusFilter; label: string }[] = [
   { value: "unknown", label: "Unknown" },
 ];
 
-function StatusPanel({ slots, selectedId, onSelect }: ParkingSelectionProps) {
+function StatusPanel({ slots, selectedId, onSelect, onAnalyzed }: StatusPanelProps) {
   const [filter, setFilter] = useState<StatusFilter>("all");
   const visibleSlots = slots.filter(
     (slot) => filter === "all" || slot.status === filter,
@@ -63,7 +66,7 @@ function StatusPanel({ slots, selectedId, onSelect }: ParkingSelectionProps) {
           </li>
         ))}
       </ul>
-      <ImageUpload />
+      <ImageUpload onAnalyzed={onAnalyzed} />
     </aside>
   );
 }
