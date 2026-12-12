@@ -24,11 +24,15 @@ function StatusPanel({ slots, selectedId, onSelect, onAnalyzed }: StatusPanelPro
 
   return (
     <aside className="status-panel" aria-labelledby="status-title">
+
       <div className="status-panel-heading">
         <h2 id="status-title">Lot status</h2>
         <span className="count-badge">{slots.length} spaces</span>
       </div>
+
       <label className="filter-label" htmlFor="status-filter">Show spaces</label>
+
+
       <div className="select-wrapper">
         <select
           id="status-filter"
@@ -41,13 +45,18 @@ function StatusPanel({ slots, selectedId, onSelect, onAnalyzed }: StatusPanelPro
         </select>
         <span aria-hidden="true">⌄</span>
       </div>
+
+
       <div className="list-heading" aria-hidden="true">
         <span>SPACE</span>
         <span>STATUS</span>
       </div>
+
+
       <ul className="space-list" aria-label="Parking space statuses">
         {visibleSlots.map((slot) => (
           <li key={slot.id}>
+
             <button
               type="button"
               className={`space-row${selectedId === slot.id ? " is-selected" : ""}`}
@@ -63,10 +72,15 @@ function StatusPanel({ slots, selectedId, onSelect, onAnalyzed }: StatusPanelPro
                 {statusLabels[slot.status]}
               </span>
             </button>
+
           </li>
         ))}
+
       </ul>
+
+
       <ImageUpload onAnalyzed={onAnalyzed} />
+      
     </aside>
   );
 }

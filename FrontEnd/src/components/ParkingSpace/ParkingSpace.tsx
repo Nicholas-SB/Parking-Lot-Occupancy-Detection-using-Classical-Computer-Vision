@@ -23,6 +23,7 @@ function ParkingSpace({
   selected,
   onSelect,
 }: ParkingSpaceProps) {
+
   return (
     <button
       type="button"
@@ -37,7 +38,9 @@ function ParkingSpace({
       aria-pressed={selected}
       onClick={onSelect}
     >
+
       <span>{id.padStart(2, "0")}</span>
+      
     </button>
   );
 }

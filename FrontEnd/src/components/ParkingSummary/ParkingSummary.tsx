@@ -20,12 +20,14 @@ function ParkingSummary({ slots }: ParkingSummaryProps) {
 
   return (
     <section className="summary" aria-label="Parking summary">
+
       {metrics.map(({ label, count }) => (
         <article className="summary-card" key={label}>
           <span>{label}</span>
           <strong>{String(count).padStart(2, "0")}</strong>
         </article>
       ))}
+      
     </section>
   );
 }

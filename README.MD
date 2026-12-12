@@ -4,9 +4,11 @@ Detects which of the 20 parking slots in a fixed camera view are occupied or emp
 
 ## Python setup
 
-From the project root, install the Python dependencies for the backend, preprocessing, evaluation, and annotation tools.
+From the project root, create a venv and dinstall the Python dependencies for the backend, preprocessing, evaluation, and annotation tools.
 
 ```powershell
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
 python -m pip install -r requirements.txt
 ```
 

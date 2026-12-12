@@ -10,8 +10,7 @@ from to_frontend import to_frontend, load_json
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "Preprocessing"))
-from preprocessing import (read_image, load_slots, preprocess, background_mask,
-                           prepare_reference, analyse_frame, default_params)
+from preprocessing import (read_image, load_slots, preprocess, background_mask, prepare_reference, analyse_frame, default_params)
 
 DATA = ROOT / "Preprocessing" / "Dataset" / "Version 1"
 SLOTS_PATH = DATA / "slots.json"
@@ -23,8 +22,11 @@ NIGHT_THRESHOLD = 126
 
 FRONTEND_ORIGINS = ["http://localhost:5173", "http://127.0.0.1:5173"]
 
+
+
 # load once at startup
 slots_data = load_slots(SLOTS_PATH)
+
 params = default_params()  # Bryan's frozen thresholds
 size = (slots_data["image_width"], slots_data["image_height"])
 road_mask = background_mask(slots_data["slots"], size)
@@ -41,13 +43,16 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+
 def pick_reference(frame_bgr):
     """Night reference for dark photos, day reference otherwise."""
     gray = preprocess(frame_bgr, size, params["blur_kernel"])
     brightness = float(gray[road_mask].mean())
     if (brightness < NIGHT_THRESHOLD):
         return night_ref, "night", brightness
+    
     return day_ref, "day", brightness
+
 
 # routes
 @app.get("/health")
@@ -69,6 +74,6 @@ async def analyze(file: UploadFile = File(...)):
     ref, group, brightness = pick_reference(frame)
     result = analyse_frame(frame, ref, slots_data, params)
     latest = to_frontend(result)
-    print(f"[analyze] {file.filename}: {group} reference (brightness {brightness:.0f}), "
-          f"{result['summary']['occupied']}/20 occupied")
+    print(f"[analyze] {file.filename}: {group} reference (brightness {brightness:.0f}), "f"{result['summary']['occupied']}/20 occupied")
+    
     return latest

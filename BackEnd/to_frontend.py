@@ -3,6 +3,7 @@ import json
 INPUT_PATH = "./Preprocessing/results_ground_truth_final/044_output.json"
 OUTPUT_PATH = "./FrontEnd/src/data/Output.json"
 
+
 def load_json(path):
     with open(path, 'r', encoding="utf-8") as file:
         return json.load(file)
@@ -18,6 +19,7 @@ def to_frontend(result):
         }
 
     return converted
+
 
 if (__name__ == "__main__"):
     results = load_json(INPUT_PATH)

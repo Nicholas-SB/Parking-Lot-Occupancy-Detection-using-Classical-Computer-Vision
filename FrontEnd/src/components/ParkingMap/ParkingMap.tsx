@@ -7,8 +7,11 @@ const legendStatuses: ParkingStatus[] = ["empty", "occupied", "unknown"];
 
 function ParkingMap({ slots, selectedId, onSelect }: ParkingSelectionProps) {
   return (
+
     <section className="map-panel" aria-labelledby="map-title">
+
       <h2 id="map-title">Parking lot</h2>
+
       <div className="legend" aria-label="Map legend">
         {legendStatuses.map((status) => (
           <span key={status}>
@@ -17,8 +20,10 @@ function ParkingMap({ slots, selectedId, onSelect }: ParkingSelectionProps) {
           </span>
         ))}
       </div>
+
       <ParkingLot slots={slots} selectedId={selectedId} onSelect={onSelect} />
     </section>
+    
   );
 }
 
